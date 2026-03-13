@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Pay Now</title>
+
+<style>
+body{
+font-family:sans-serif;
+text-align:center;
+margin-top:120px;
+}
+
+button{
+display:block;
+margin:15px auto;
+padding:15px 25px;
+font-size:18px;
+cursor:pointer;
+}
+</style>
+
+<script>
+
+function openGpay(){
+window.location.href="tez://upi/pay?pa=7208609084@fam&pn=rashi&cu=INR";
+}
+
+function openPhonePe(){
+window.location.href="phonepe://pay?pa=7208609084@fam&pn=rashi&cu=INR";
+}
+
+function openUPI(){
+window.location.href="upi://pay?pa=7208609084@fam&pn=rashi&cu=INR";
+}
+
+</script>
+
+</head>
+
+<body>
+
+<h2>Choose Payment App</h2>
+
+<button onclick="openGpay()">Pay with Google Pay</button>
+
+<button onclick="openPhonePe()">Pay with PhonePe</button>
+
+<button onclick="openUPI()">Open Any UPI App</button>
+
+</body>
+</html>
